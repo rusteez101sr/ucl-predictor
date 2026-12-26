@@ -181,6 +181,6 @@
       "status": "SCHEDULED"
     }
   ],
-  "timestamp": "2026-12-26T03:51:33.165Z",
+  "timestamp": "2026-12-26T12:08:12.792Z",
   "reason": "refresh: demo cache validated (no live API / key missing)"
 }
